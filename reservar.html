@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posicionar información a la derecha con imagen</title>
+<style>
+  .contenedor {
+    width: 80%; /* Ancho del contenedor */
+    margin: 0 auto; /* Centrar el contenedor */
+    border: 1px solid #ccc; /* Borde para visualizar el contenedor */
+    padding: 20px; /* Espaciado interior del contenedor */
+    position: relative; /* Establecer posición relativa */
+    overflow: hidden; /* Asegurar que el contenido no se desborde */
+  }
+
+  .informacion-derecha {
+    position: absolute; /* Establecer posición absoluta */
+    top: 0; /* Posicionamiento desde la parte superior */
+    right: 0; /* Posicionamiento desde la derecha */
+    width: 300px; /* Ancho del elemento de información */
+    background-color: #f0f0f0; /* Color de fondo */
+    padding: 10px; /* Espaciado interior */
+  }
+
+  .imagen {
+    float: right; /* Alinear la imagen a la derecha */
+    margin-left: 10px; /* Espacio entre la imagen y el texto */
+  }
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+  <h1>Contenedor principal</h1>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla auctor purus ut dui tincidunt, eget luctus velit suscipit.</p>
+  <div class="informacion-derecha">
+    <img class="imagen" src="ruta_de_la_imagen.jpg" alt="Descripción de la imagen">
+    <h2>Información a la derec
+

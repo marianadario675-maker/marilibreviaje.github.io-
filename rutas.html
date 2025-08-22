@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Rutas - Libre Viaje</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #0047ab;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-top: 30px;
+            color: #0047ab;
+        }
+
+        /* Filtro de rutas */
+        .filter {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .filter select {
+            padding: 10px;
+            font-size: 1.1em;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .routes-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .route {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .route img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .route h3 {
+            font-size: 1.8em;
+            color: #0047ab;
+            margin: 20px 0;
+        }
+
+        .route p {
+            font-size: 1.1em;
+            color: #555;
+            padding: 0 20px;
+            margin-bottom: 20px;
+        }
+
+        .route a {
+            text-decoration: none;
+            background-color: #0047ab;
+            color: white;
+            padding: 12px 25px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+
+        .route a:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Rutas - Libre Viaje</h1>
+        <p>Descubre las mejores rutas para tu próximo viaje</p>
+    </header>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <h2 class="section-title">Elige tu próxima ruta</h2>
+        <p>Explora nuestras rutas más populares y comienza a planificar tu aventura.</p>
+
+        <!-- Filtro de Rutas -->
+        <div class="filter">
+            <label for="categoria">Selecciona una categoría:</label>
+            <select id="categoria" name="categoria">
+                <option value="aventura">Aventura</option>
+                <option value="playa">Playa</option>
+                <option value="cultura">Cultura</option>
+            </select>
+        </div>
+
+        <!-- Contenedor de rutas -->
+        <div class="routes-container">
+            <!-- Ruta 1 -->
+            <div class="route">
+                <img src="cancun.webp" alt=" cancun.webp" width="400" alt="playa de playa ">
+                <h3>"CANCUN MEXICO"</h3>
+                <p>Cancún cuenta con una gran oferta de actividades que lo convierten en un paraíso para los amantes de la naturaleza y la aventura. Bucea o haz snorkel en los místicos cenotes que se ubican a sus alrededores; disfruta del mar practicando kayak o manejando una moto acuática.</p>
+                <a href= "https://www.caribemexicano.travel/cancun/index.html ">Ver Más</a>
+
+            </div>
+
+            <!-- Ruta 2 -->
+            <div class="route">
+                <img src="mazatlan.webp" alt=" mazatlan.jpg" width="400" alt="Ruta Playa">
+                <h3>"MAZATLAN"</h3>
+                <p>Es una ciudad ubicada en el estado mexicano de Sinaloa, cabecera del municipio del mismo nombre. Es apodada como «La perla del Pacífico».6 De acuerdo con el Censo de Población y Vivienda 2020, Mazatlán tenía una población de 441 975 habitantes por lo que se mantiene como la segunda ciudad más poblada de Sinaloa, después de Culiacá</p>
+                <a href= "https://sinaloa.travel/destinos/mazatlan ">Ver Más</a>
+            </div>
+
+            <!-- Ruta 3 -->
+            <div class="route">
+                <img src="chiapas.png" alt="chiapas.png " width="400" alt="Ruta Cultura">
+                <h3>CHIAPAS</h3>
+                <p>Chiapas es una tierra de sensaciones: es sentir el olor profundo del café, es paladear la dulzura de un mango ataúlfo, es ver una parvada de guacamayas en la selva, es oír el interminable correr del agua o palpar la delicadeza de un textil tradicional</p>
+                <a href="https://www.gettyimages.com.mx/fotos/chiapas">Ver Más</a>
+            </div>
+
+            <!-- Ruta 4 -->
+            <div class="route">
+                <img src="los cabos.jpg" alt="los cabos.jpg" width="400" alt="Ruta aventura ">
+                <h3>LOS CABOS BAJA CALIFORNIA</h3></h3>
+                <p>Los Cabos es un destino de clase mundial, hogar de playas prístinas, paisajes desérticos e impresionantes cañones y montañas. Famoso por sus hoteles de lujo, cocina de renombre a nivel internacional con chef poseedores de estrellas Michelín y clima paradisíaco durante todo el año. </p>
+                <a href="https://www.gettyimages.com.mx/fotos/los-cabos-mexico">Ver Más</a>
+            </div>
+            
+        <!-- Ruta 5 -->
+        <div class="route">
+            <img src="tulum.webp" alt="tulum.webp" width="400"  alt="Ruta aventura ">
+            <h3>TULUM</h3></h3>
+            <p> El Pueblo Mágico de Tulum es un punto obligado y la mejor muestra del encanto maya gracias a sus ruinas situadas al borde del Mar Caribe; además de ser la única zona arqueológica que se asienta a la orilla de un acantilado, bajo el cual se encuentra la playa del Paraíso, una de las mejores y más hermosas playas de la Riviera Maya y muy probablemente, la más retratada </p>
+            <a href="#">Ver Más</a>
+        </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

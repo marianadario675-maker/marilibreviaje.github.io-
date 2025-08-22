@@ -1,0 +1,97 @@
+<style>
+          
+    .contenedor {
+      width: 100%; /* Ancho del contenedor */
+      margin: 0 auto; /* Centrar el contenedor */
+      border: 6px solid #110c55; /* Borde para visualizar el contenedor */
+      padding: 20px; /* Espaciado interior del contenedor */
+      background-color: #c3caf1; /* Color de fondo */
+      position: relative; /* Establecer posición relativa */
+    }
+  
+    
+  </style>
+  </head>
+  <body>
+  
+  <div class="contenedor">
+    <h1>TRASFERENCIA BANCARIA</h1>
+    
+    </div>
+  </div><style>
+          
+    .contenedor {
+      width: 100%; /* Ancho del contenedor */
+      margin: 0 auto; /* Centrar el contenedor */
+      border: 6px solid #110c55; /* Borde para visualizar el contenedor */
+      padding: 20px; /* Espaciado interior del contenedor */
+      background-color: #c3caf1; /* Color de fondo */
+      position: relative; /* Establecer posición relativa */
+    }
+  
+    
+  </style>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+
+    </section>
+
+    <div class="container">
+        <form action="procesar_transferencia.php" method="post">
+            <label for="nombre">Nombre </label>
+            <input type="text" id="cuenta_destino" name="cuenta_destino" required><br>
+            <label for="nombre">Apellido </label>
+            <input type="text" id="cuenta_destino" name="cuenta_destino" required><br>
+            <label for="telefono">Telefono:</label>
+            <input type="number" id="Telefono" name="Telefono" required><br>
+            <label for="nombre">correo </label>
+            <input type="text" id="cuenta_destino" name="cuenta_destino" required><br>
+            <label for="Direccion">Direccion:</label>
+            <input type="number" id="Direccion" name="Direccion" required><br>
+            <label for="monto">Monto:</label>
+            <input type="number" id="monto" name="monto" required><br>
+            <label for="Numero de la ruta">Numero de la ruta:</label>
+            <input type="number" id="Numero de la ruta" name="Numero de la ruta" required><br>
+            <label for="Numero de la tarjeta">Numero de la tarjeta:</label>
+            <input type="number" id="Numero de la tajeta" name="Numero de la tarjeta" required><br>
+            
+
+    
+                  <label for="mensaje">Mensaje:</label>
+                  <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br>
+      <a href="enviar tranferencia.html">enviar trasferencia </a>
+
+                 
+              </form>
+          </section>
+
+            <img src="https://i.pinimg.com/236x/18/b1/91/18b1910e8aa924b9c9575150e1087657.jpg" class="img-fluid" alt="https://i.pinimg.com/236x/18/b1/91/18b1910e8aa924b9c9575150e1087657.jpg">
+
+        </form>
+  
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTRA FORMA DE PAGO</title>
+</head>
+<body>
+    <h1>OTRA FORMA DE PAGO</h1>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="tucorreodepaypal@example.com">
+        <input type="hidden" name="currency_code" value="USD">
+        <input type="hidden" name="item_name" value="Producto o Servicio">
+        <input type="hidden" name="amount" value="10.00"> <!-- Monto a pagar -->
+        <input type="hidden" name="return" value="http://tusitio.com/pago_exitoso.html">
+        <input type="hidden" name="cancel_return" value="http://tusitio.com/pago_cancelado.html">
+        <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynow_LG.gif" border="0" name="submit" alt="Pagar con PayPal">
+        <img alt="" border="0" src="https://www.paypal.com/es_XC/i/scr/pixel.gif" width="1" height="1">
+    </form>
+</body>
+</html>
